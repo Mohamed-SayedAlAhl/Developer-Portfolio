@@ -1,0 +1,294 @@
+/* font-family: "Plus Jakarta Sans", sans-serif; */
+/* font-family: "Poppins", sans-serif; */
+
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #161513;
+    color: #C5C5C5;
+}
+
+/* Start Navigation Bar */
+.navbar {
+    background-color: #222222;
+}
+
+.navbar .navbar-brand img {
+    max-height: 56px;
+}
+
+.navbar .navbar-toggler {
+    filter: brightness(0) invert(1);
+}
+
+.navbar div .navbar-nav .nav-item .nav-link {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: #fff;
+    font-size: 15px;
+}
+
+/* End Navigation Bar */
+
+/* Start Main Content */
+main {
+    padding-top: 97px;
+    padding-bottom: 88px;
+    text-align: center;
+}
+
+main figure img {
+    max-width: 213px;
+}
+
+main header h1 {
+    font-size: clamp(24px, 5vw, 55px);
+    font-weight: bold;
+    color: #FFFFFF;
+    max-width: 656px;
+    margin: auto;
+    margin-top: 41px;
+    margin-bottom: 39px;
+}
+
+main header h1 span {
+    background: linear-gradient(90deg, #FF8660, #9A33FF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    display: inline-block;
+}
+
+main article p {
+    font-weight: light;
+    font-size: 18px;
+    max-width: 679px;
+    margin: auto;
+    margin-bottom: 54px;
+}
+
+main article div {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+main article div button {
+    border-radius: 50px;
+    padding: 16px 29px;
+    font-size: 21px;
+    font-weight: medium;
+    border: 2px solid #fff;
+}
+
+main article div button:first-child {
+    background: #fff;
+    color: #161513;
+}
+
+main article div button:last-child {
+    background: transparent;
+    color: #fff;
+}
+
+/* End Main Content */
+
+/* Start Experience Section */
+.experience-section {
+    margin-bottom: 99px;
+    text-align: center;
+}
+
+.experience-section header h4 {
+    margin-bottom: 48px;
+    font-weight: 600;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+.experience-section article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 60px;
+}
+
+.experience-section article img {
+    max-height: 42px;
+}
+
+/* End Experience Section */
+
+/* Start Projects Section */
+.projects-section {
+    margin-bottom: 96px;
+}
+
+.projects-section header h3 {
+    text-align: center;
+    font-weight: 800;
+    font-size: 35px;
+    text-transform: uppercase;
+    margin-bottom: 23px;
+}
+
+.projects-section header h3 span {
+    background: linear-gradient(359deg, #D5491D, #FF8660);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    display: inline-block;
+}
+
+.projects-section article a {
+    text-decoration: none;
+    background-color: #2A2A2A;
+    display: block;
+    border-radius: 18px;
+    margin-bottom: 30px;
+}
+
+.projects-section article a figure img {
+    width: 100%;
+}
+
+.projects-section article a .cart-action {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 24px;
+}
+
+.projects-section article a .cart-action p {
+    font-weight: 800;
+    font-size: 10px;
+    text-transform: uppercase;
+    color: #C5C5C5;
+    margin-bottom: 1px;
+}
+
+.projects-section article a .cart-action h5 {
+    font-weight: 800;
+    font-size: 19px;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+/* End Projects Section */
+
+/* Start Experience Jobs */
+.experience-jobs {
+    margin-bottom: 106px;
+}
+
+.experience-jobs header h3 {
+    text-align: center;
+    font-weight: 800;
+    font-size: 35px;
+    text-transform: uppercase;
+    margin-bottom: 23px;
+}
+
+.experience-jobs header h3 span {
+    background: linear-gradient(359deg, #1373D1, #5BADFF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    display: inline-block;
+}
+
+.experience-jobs article .experience-cart {
+    margin-bottom: 50px;
+}
+
+.experience-jobs article .experience-cart .cart-title {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 23px;
+}
+
+.experience-jobs article .experience-cart .cart-title div:first-child {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.experience-jobs article .experience-cart .cart-title div:first-child h5 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 21.74px;
+    color: #fff;
+}
+
+.experience-jobs article .experience-cart .cart-title div:last-child span {
+    font-weight: 400;
+    font-size: 14.49px;
+    color: #8491A0;
+}
+
+.experience-jobs article .experience-cart p {
+    font-weight: 400;
+    font-size: 14.49px;
+    color: #8491A0;
+}
+
+/* End Experience Jobs */
+
+/* Start Footer */
+footer {
+    background-color: #191919;
+    padding-top: 82px;
+    padding-bottom: 101px;
+}
+
+footer header h3 {
+    font-weight: bold;
+    font-size: 24px;
+    color: #FFFFFF;
+    margin-bottom: 34px;
+}
+
+footer article p {
+    font-weight: light;
+    font-size: 14px;
+    margin-bottom: 22px;
+    max-width: 976px;
+}
+
+footer article a {
+    text-decoration: none;
+    color: #c5c5c5;
+}
+
+footer article div {
+    margin-top: 41px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 27px;
+}
+
+/* End Footer */
+
+
+
+
+/* Start Media Query */
+@media (min-width: 991px) {
+    .navbar div .navbar-nav {
+        gap: 71px;
+    }
+}
+
+@media(max-width: 767px) {
+    .experience-section article {
+        gap: 20px;
+    }
+}
+
+/* End Media Query */
